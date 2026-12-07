@@ -5,27 +5,27 @@
 
 ### Bug Fixes 🐞
 
-* **tui:** line an untracked file's path up with the others ([f2aff4e](https://github.com/narnaud/git-loom/commit/f2aff4e171395e2860944f63004466eeb9a0963d))
+* **tui:** line an untracked file's path up with the others ([f2aff4e](https://github.com/narnaud/git-loom/commit/f2aff4e171395e2860944f63004466eeb9a0963d)) by @narnaud
 
 
 ### Performance Improvements ⚡
 
-* **weave:** spawn git three times less per weave rebase ([0012904](https://github.com/narnaud/git-loom/commit/001290480fe5abfdc450fa47024bc54943b90e00))
+* **weave:** spawn git three times less per weave rebase ([0012904](https://github.com/narnaud/git-loom/commit/001290480fe5abfdc450fa47024bc54943b90e00)) by @narnaud
 
 
 ### Changes
 
-* **fold:** write fold's success texts once ([0bf52b7](https://github.com/narnaud/git-loom/commit/0bf52b7251dd7fbaaf8be44f0df5a65befc64a14))
-* **remote:** unit `RemoteType` with one value/name table ([5c2394a](https://github.com/narnaud/git-loom/commit/5c2394af6ce3485b50c3c2689adce823f7458c50))
-* small local dedups, one batch ([a2f67f0](https://github.com/narnaud/git-loom/commit/a2f67f05dbd692c1f07566cff33b2b2702ba5c51))
-* **staging:** build a picker's placeholder entry in one place ([2ee306b](https://github.com/narnaud/git-loom/commit/2ee306b2fac77930959399bd3c1e6616ad809bc3))
-* **weave:** find a commit through `locate` alone ([c5ef783](https://github.com/narnaud/git-loom/commit/c5ef783563428c01c40ab0223db838884fd0d8b9))
+* **fold:** write fold's success texts once ([0bf52b7](https://github.com/narnaud/git-loom/commit/0bf52b7251dd7fbaaf8be44f0df5a65befc64a14)) by @narnaud
+* **remote:** unit `RemoteType` with one value/name table ([5c2394a](https://github.com/narnaud/git-loom/commit/5c2394af6ce3485b50c3c2689adce823f7458c50)) by @narnaud
+* small local dedups, one batch ([a2f67f0](https://github.com/narnaud/git-loom/commit/a2f67f05dbd692c1f07566cff33b2b2702ba5c51)) by @narnaud
+* **staging:** build a picker's placeholder entry in one place ([2ee306b](https://github.com/narnaud/git-loom/commit/2ee306b2fac77930959399bd3c1e6616ad809bc3)) by @narnaud
+* **weave:** find a commit through `locate` alone ([c5ef783](https://github.com/narnaud/git-loom/commit/c5ef783563428c01c40ab0223db838884fd0d8b9)) by @narnaud
 
 
 ### Other
 
-* **deps:** bump anyhow from 1.0.104 to 1.0.105 ([7698e64](https://github.com/narnaud/git-loom/commit/7698e641dc2bd89f26a7f64632ad291c41fccbb3))
-* **deps:** lock bindgen to syn 3 and prettyplease 0.3 ([3a95193](https://github.com/narnaud/git-loom/commit/3a95193059869fc53b2057d71a420c8517630a03))
+* **deps:** bump anyhow from 1.0.104 to 1.0.105 ([7698e64](https://github.com/narnaud/git-loom/commit/7698e641dc2bd89f26a7f64632ad291c41fccbb3)) by @dependabot[bot]
+* **deps:** lock bindgen to syn 3 and prettyplease 0.3 ([3a95193](https://github.com/narnaud/git-loom/commit/3a95193059869fc53b2057d71a420c8517630a03)) by @narnaud
 
 ## [1.3.0](https://github.com/narnaud/git-loom/compare/v1.2.0...v1.3.0) (2026-12-02)
 
